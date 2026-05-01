@@ -1,7 +1,7 @@
 team : C
 
 manager: manager_c2
-coach: caps_c
+coach: coach_c
 members:
 - m1
 - m2
